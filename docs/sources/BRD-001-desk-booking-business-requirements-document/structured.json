@@ -1,0 +1,279 @@
+{
+  "schema": "iris-source-v1",
+  "source": "BRD-001",
+  "sha256": "2b8d91c94dc31c0b5184c86b8e21d189718252e465ec08e6a0eb78f2c4b0665a",
+  "sections": [
+    {
+      "id": "1",
+      "title": "Background",
+      "requirements": []
+    },
+    {
+      "id": "2",
+      "title": "Business objectives",
+      "requirements": []
+    },
+    {
+      "id": "3.1",
+      "title": "Scope: one office",
+      "requirements": [
+        {
+          "id": "BRD-001-R001",
+          "kind": "constraint",
+          "text": "One office only.",
+          "quote": "In scope: one office"
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "title": "Scope: whole-day desks",
+      "requirements": [
+        {
+          "id": "BRD-001-R002",
+          "kind": "constraint",
+          "text": "Desks are used for whole days, never part of a day.",
+          "quote": "desks used for whole days"
+        }
+      ]
+    },
+    {
+      "id": "3.3",
+      "title": "Scope: web app on desktop and phone browsers",
+      "requirements": [
+        {
+          "id": "BRD-001-R003",
+          "kind": "constraint",
+          "text": "The product is a web app used on desktop and phone browsers.",
+          "quote": "a web app used on desktop and phone browsers"
+        }
+      ]
+    },
+    {
+      "id": "3.4",
+      "title": "Scope: out of scope",
+      "requirements": [
+        {
+          "id": "BRD-001-R004",
+          "kind": "constraint",
+          "text": "Out of scope: meeting rooms, half-day or hourly use, several offices, parking, calendar integration and sign-in.",
+          "quote": "Out of scope: meeting rooms, half-day or hourly use, several offices, parking, calendar integration"
+        }
+      ]
+    },
+    {
+      "id": "3.5",
+      "title": "Scope: sign-in through single sign-on",
+      "requirements": [
+        {
+          "id": "BRD-001-R005",
+          "kind": "constraint",
+          "text": "Sign-in is not built: the app uses the company's existing single sign-on, and every user already has a name, an email and a role.",
+          "quote": "app uses the company's existing single sign-on; every user already has a name, an email and a role)."
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Stakeholders and users",
+      "requirements": []
+    },
+    {
+      "id": "5.1",
+      "title": "Floors and desks",
+      "requirements": [
+        {
+          "id": "BRD-001-R006",
+          "kind": "functional",
+          "text": "The office is organised into floors, each floor has desks with a short label such as \"2-14\", and desks differ in equipment and position — staff care mainly about a monitor, a standing desk and a window seat.",
+          "quote": "staff care mainly about a monitor, a standing desk and a window seat."
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "title": "The admin maintains floors and desks",
+      "requirements": [
+        {
+          "id": "BRD-001-R007",
+          "kind": "functional",
+          "text": "The office admin keeps the list of floors and desks up to date by adding, renaming and removing them, and two desks on the same floor never share a label.",
+          "quote": "The office admin keeps the list of floors and desks up to date"
+        }
+      ]
+    },
+    {
+      "id": "5.3",
+      "title": "A desk out of use for a period",
+      "requirements": [
+        {
+          "id": "BRD-001-R008",
+          "kind": "functional",
+          "text": "A desk can be unusable for a period, for example during repair; everyone who was relying on that desk for the period is told by email and is not left believing they still have it; a desk people rely on in the future does not simply disappear from the office.",
+          "quote": "A desk is sometimes unusable for a period, for example while it is repaired."
+        }
+      ]
+    },
+    {
+      "id": "5.4",
+      "title": "Reserving a desk for a day",
+      "requirements": [
+        {
+          "id": "BRD-001-R009",
+          "kind": "functional",
+          "text": "Staff reserve a specific desk for a specific day before they come in, up to two weeks ahead; one person holds at most one desk per day; a desk is held by at most one person per day even when two take it at the same moment, and the person who loses is told the desk was just taken and can choose another.",
+          "quote": "Staff reserve a specific desk for a specific day before they come in, up to two weeks ahead."
+        }
+      ]
+    },
+    {
+      "id": "5.5",
+      "title": "Choosing from the floor for a day",
+      "requirements": [
+        {
+          "id": "BRD-001-R010",
+          "kind": "functional",
+          "text": "When choosing, staff see the whole floor for that day with each desk free, taken or unusable, and can narrow the free desks by equipment and position.",
+          "quote": "When choosing, staff should see the whole floor for that day: which desks are free, taken or unusable"
+        }
+      ]
+    },
+    {
+      "id": "5.6",
+      "title": "Closed days and public holidays",
+      "requirements": [
+        {
+          "id": "BRD-001-R011",
+          "kind": "functional",
+          "text": "The office is closed at weekends and on public holidays; the admin maintains the holiday list; no desk can be reserved for a closed day.",
+          "quote": "The office is closed at weekends and on public holidays."
+        }
+      ]
+    },
+    {
+      "id": "5.7",
+      "title": "Seeing my own reservations",
+      "requirements": [
+        {
+          "id": "BRD-001-R012",
+          "kind": "functional",
+          "text": "Staff see the desks they have reserved, upcoming and for the last month, and only their own.",
+          "quote": "Staff can see the desks they have reserved, upcoming and for the last month, and only their own."
+        }
+      ]
+    },
+    {
+      "id": "5.8",
+      "title": "Giving up a reservation",
+      "requirements": [
+        {
+          "id": "BRD-001-R013",
+          "kind": "functional",
+          "text": "Staff can give up a reservation until 09:00 on the day itself, after which it stands; a desk given up is available to others straight away.",
+          "quote": "Staff can give up a reservation until 09:00 on the day itself, after which it stands."
+        }
+      ]
+    },
+    {
+      "id": "5.9",
+      "title": "The day-before reminder",
+      "requirements": [
+        {
+          "id": "BRD-001-R014",
+          "kind": "functional",
+          "text": "Staff receive a reminder email at 17:00 the day before each reservation, from which they can give the desk up under the same 09:00 rule.",
+          "quote": "staff receive a reminder email at 17:00 the day before each reservation"
+        }
+      ]
+    },
+    {
+      "id": "5.10",
+      "title": "Office time zone",
+      "requirements": [
+        {
+          "id": "BRD-001-R015",
+          "kind": "functional",
+          "text": "All times in these rules are the office's own time zone, not the time zone of the person's device.",
+          "quote": "All times in these rules are the office's own time zone, not the time zone of the person's device."
+        }
+      ]
+    },
+    {
+      "id": "5.11",
+      "title": "Recording what happened for facilities",
+      "requirements": [
+        {
+          "id": "BRD-001-R016",
+          "kind": "functional",
+          "text": "Every reservation, release and change to the office layout is recorded with who made it and when, so the facilities manager can report on usage.",
+          "quote": "Every reservation, release and change to the office layout is recorded with who made it and when"
+        }
+      ]
+    },
+    {
+      "id": "6.1",
+      "title": "Floor view performance",
+      "requirements": [
+        {
+          "id": "BRD-001-R017",
+          "kind": "non-functional",
+          "text": "Viewing a floor for a day takes no more than 2 seconds for an office of up to 300 desks.",
+          "quote": "Viewing a floor for a day takes no more than 2 seconds for an office of up to 300 desks."
+        }
+      ]
+    },
+    {
+      "id": "6.2",
+      "title": "Browser support",
+      "requirements": [
+        {
+          "id": "BRD-001-R018",
+          "kind": "non-functional",
+          "text": "Works on current Chrome, Edge, Safari and Firefox, at phone width and above.",
+          "quote": "Works on current Chrome, Edge, Safari and Firefox, at phone width and above."
+        }
+      ]
+    },
+    {
+      "id": "6.3",
+      "title": "Admin-only changes",
+      "requirements": [
+        {
+          "id": "BRD-001-R019",
+          "kind": "non-functional",
+          "text": "Only office admins can change the office layout or the holiday list.",
+          "quote": "Only office admins can change the office layout or the holiday list."
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Success measures",
+      "requirements": []
+    },
+    {
+      "id": "8.1",
+      "title": "Assumption: single sign-on identity",
+      "requirements": [
+        {
+          "id": "BRD-001-R020",
+          "kind": "assumption",
+          "text": "Single sign-on already provides each user's name, email and whether they are an office admin.",
+          "quote": "Single sign-on already provides each user's name, email and whether they are an office admin."
+        }
+      ]
+    },
+    {
+      "id": "8.2",
+      "title": "Assumption: email service",
+      "requirements": [
+        {
+          "id": "BRD-001-R021",
+          "kind": "assumption",
+          "text": "The company's email service can be used to send notifications and reminders.",
+          "quote": "The company's email service can be used to send notifications and reminders."
+        }
+      ]
+    }
+  ]
+}
