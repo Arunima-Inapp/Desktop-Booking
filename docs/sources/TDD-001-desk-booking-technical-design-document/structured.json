@@ -1,0 +1,473 @@
+{
+  "schema": "iris-source-v1",
+  "source": "TDD-001",
+  "sha256": "18fa70cd531e379bda3f227d072b38784da40fbb68dd9095e15634022e3c2fae",
+  "sections": [
+    {
+      "id": "1",
+      "title": "Purpose",
+      "requirements": []
+    },
+    {
+      "id": "2.1",
+      "title": "Web app stack",
+      "requirements": [
+        {
+          "id": "TDD-001-R001",
+          "kind": "setup",
+          "text": "The web app is React 19 with TypeScript and Vite, responsive from 360 px wide.",
+          "quote": "React 19, TypeScript, Vite"
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "title": "API service stack",
+      "requirements": [
+        {
+          "id": "TDD-001-R002",
+          "kind": "setup",
+          "text": "The API service is Node.js 22 with Fastify, TypeScript and Drizzle ORM; it holds the REST API, authorisation, all business rules, and writes the audit log and outbox.",
+          "quote": "Node.js 22, Fastify, TypeScript, Drizzle ORM"
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "title": "Database",
+      "requirements": [
+        {
+          "id": "TDD-001-R003",
+          "kind": "setup",
+          "text": "PostgreSQL 16 is the system of record, and its constraints enforce the one-desk and one-person-per-day rules.",
+          "quote": "Constraints enforce the one-desk and one-person-per-day rules."
+        }
+      ]
+    },
+    {
+      "id": "2.4",
+      "title": "One image, two processes",
+      "requirements": [
+        {
+          "id": "TDD-001-R004",
+          "kind": "setup",
+          "text": "One deployable container image runs as two processes, `api` and `worker`.",
+          "quote": "One deployable container image runs as two processes"
+        }
+      ]
+    },
+    {
+      "id": "2.5",
+      "title": "No message broker",
+      "requirements": [
+        {
+          "id": "TDD-001-R005",
+          "kind": "setup",
+          "text": "There is no message broker; the outbox table is the queue.",
+          "quote": "There is no message broker"
+        }
+      ]
+    },
+    {
+      "id": "2.6",
+      "title": "Scheduler and mail worker",
+      "requirements": [
+        {
+          "id": "TDD-001-R006",
+          "kind": "setup",
+          "text": "The scheduler and mail worker run from the same codebase as the API, as a separate process, sending queued emails and the 17:00 reminders.",
+          "quote": "Same codebase as the API, run as a separate process"
+        }
+      ]
+    },
+    {
+      "id": "3.1",
+      "title": "Sign-in with OIDC",
+      "requirements": [
+        {
+          "id": "TDD-001-R007",
+          "kind": "setup",
+          "text": "The SPA signs in with OIDC authorisation code plus PKCE; the API validates the ID token and issues an HTTP-only, SameSite=Lax session cookie lasting 8 hours.",
+          "quote": "The SPA signs in with OIDC authorisation code + PKCE."
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "title": "Person from the token claims",
+      "requirements": [
+        {
+          "id": "TDD-001-R008",
+          "kind": "setup",
+          "text": "On each sign-in the API upserts a person row from the token claims (sub, name, email).",
+          "quote": "On each sign-in the API upserts a `person` row from the token claims"
+        }
+      ]
+    },
+    {
+      "id": "3.3",
+      "title": "Admin from the office-admin group",
+      "requirements": [
+        {
+          "id": "TDD-001-R009",
+          "kind": "setup",
+          "text": "A person is an admin when the token carries the office-admin group.",
+          "quote": "the token carries the `office-admin` group."
+        }
+      ]
+    },
+    {
+      "id": "3.4",
+      "title": "Two roles",
+      "requirements": [
+        {
+          "id": "TDD-001-R010",
+          "kind": "setup",
+          "text": "There are two roles, employee for everyone and admin; admin-only endpoints return 403 forbidden to employees.",
+          "quote": "Two roles: employee (everyone) and admin. Admin-only endpoints return `403 forbidden` to employees."
+        }
+      ]
+    },
+    {
+      "id": "3.5",
+      "title": "Reservation queries scoped to the person",
+      "requirements": [
+        {
+          "id": "TDD-001-R011",
+          "kind": "setup",
+          "text": "Every query for reservations is scoped to the signed-in person unless the caller is an admin endpoint.",
+          "quote": "Every query for reservations is scoped to the signed-in person unless the caller is an admin endpoint."
+        }
+      ]
+    },
+    {
+      "id": "3.6",
+      "title": "CSRF token",
+      "requirements": [
+        {
+          "id": "TDD-001-R012",
+          "kind": "setup",
+          "text": "State-changing requests require the X-CSRF-Token header matching the session.",
+          "quote": "State-changing requests require the `X-CSRF-Token` header matching the session."
+        }
+      ]
+    },
+    {
+      "id": "4.1",
+      "title": "Office time zone stored",
+      "requirements": [
+        {
+          "id": "TDD-001-R013",
+          "kind": "setup",
+          "text": "The office time zone is stored in office.time_zone as an IANA name.",
+          "quote": "The office time zone is stored in `office.time_zone` (IANA name, for example `Asia/Kolkata`)."
+        }
+      ]
+    },
+    {
+      "id": "4.2",
+      "title": "Office time computed on the server",
+      "requirements": [
+        {
+          "id": "TDD-001-R014",
+          "kind": "setup",
+          "text": "A reservation's day is a date in office time; today, the 14-day window, the 09:00 cut-off and the 17:00 reminder are all computed in office time on the server, never in the browser.",
+          "quote": "reminder are all computed in office time on the server, never in the browser."
+        }
+      ]
+    },
+    {
+      "id": "4.3",
+      "title": "Server clock UTC",
+      "requirements": [
+        {
+          "id": "TDD-001-R015",
+          "kind": "setup",
+          "text": "The server clock is UTC and all timestamps are stored as timestamptz.",
+          "quote": "The server clock is UTC. All timestamps are stored as `timestamptz`."
+        }
+      ]
+    },
+    {
+      "id": "5.1",
+      "title": "Data model",
+      "requirements": [
+        {
+          "id": "TDD-001-R016",
+          "kind": "setup",
+          "text": "The data model is office, floor, desk, desk_outage, closed_day, person, reservation, audit_event and outbox, with the constraints and indexes stated.",
+          "quote": "desk(id, floor_id, label, has_monitor, is_standing, is_window, removed_at)"
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "title": "Soft delete floors and desks",
+      "requirements": [
+        {
+          "id": "TDD-001-R017",
+          "kind": "setup",
+          "text": "Floors and desks are soft-deleted with removed_at, so past reservations and audit events keep their references.",
+          "quote": "Floors and desks are soft-deleted (`removed_at`) so past reservations and audit events keep their references."
+        }
+      ]
+    },
+    {
+      "id": "5.3",
+      "title": "Partial unique indexes as the concurrency guarantee",
+      "requirements": [
+        {
+          "id": "TDD-001-R018",
+          "kind": "setup",
+          "text": "The two partial unique indexes on reservation are the concurrency guarantee: of two simultaneous attempts for the same desk or the same person on the same day, the database accepts exactly one.",
+          "quote": "same desk or the same person on the same day, the database accepts exactly one."
+        }
+      ]
+    },
+    {
+      "id": "5.4",
+      "title": "Migrations",
+      "requirements": [
+        {
+          "id": "TDD-001-R019",
+          "kind": "setup",
+          "text": "Migrations are managed with Drizzle Kit; each is forward-only and tested on a copy of production data before release.",
+          "quote": "Migrations are managed with Drizzle Kit; each migration is forward-only and tested on a copy of production data"
+        }
+      ]
+    },
+    {
+      "id": "6.1",
+      "title": "API conventions",
+      "requirements": [
+        {
+          "id": "TDD-001-R020",
+          "kind": "constraint",
+          "text": "All endpoints are under /api/v1, JSON in and out, and errors use a code and a message.",
+          "quote": "All endpoints are under `/api/v1`, JSON in and out."
+        }
+      ]
+    },
+    {
+      "id": "7.1",
+      "title": "Outbox dispatch",
+      "requirements": [
+        {
+          "id": "TDD-001-R021",
+          "kind": "setup",
+          "text": "Outbox dispatch runs every 30 seconds, takes due unsent rows with FOR UPDATE SKIP LOCKED, sends them over SMTP and sets sent_at.",
+          "quote": "Takes due, unsent rows with `FOR UPDATE SKIP LOCKED`, sends via SMTP, sets `sent_at`."
+        }
+      ]
+    },
+    {
+      "id": "7.2",
+      "title": "Retries and backoff",
+      "requirements": [
+        {
+          "id": "TDD-001-R022",
+          "kind": "setup",
+          "text": "A failed send increments attempts, stores the last error and retries with backoff of 1, 5, 15 and 60 minutes, giving up after 6 attempts and logging an error.",
+          "quote": "retries with backoff (1, 5, 15, 60 min); gives up after 6 attempts and logs an error."
+        }
+      ]
+    },
+    {
+      "id": "7.3",
+      "title": "Reminder check",
+      "requirements": [
+        {
+          "id": "TDD-001-R023",
+          "kind": "setup",
+          "text": "A reminder row is sent only if its reservation is still active; otherwise it is marked sent without an email.",
+          "quote": "A `reminder` row is sent only if its reservation is still `active`; otherwise it is marked sent without email."
+        }
+      ]
+    },
+    {
+      "id": "7.4",
+      "title": "At-least-once sending",
+      "requirements": [
+        {
+          "id": "TDD-001-R024",
+          "kind": "constraint",
+          "text": "Sending is at-least-once: a duplicate reminder is acceptable, a missing outage notice is not.",
+          "quote": "Sending is at-least-once; a duplicate reminder is"
+        }
+      ]
+    },
+    {
+      "id": "9.1",
+      "title": "Security",
+      "requirements": [
+        {
+          "id": "TDD-001-R025",
+          "kind": "non-functional",
+          "text": "Security: OIDC plus session cookie, CSRF header, admin checks on the server, HMAC release tokens, and no other people's names in floor responses.",
+          "quote": "OIDC + session cookie, CSRF header, admin checks on the server, HMAC release tokens"
+        }
+      ]
+    },
+    {
+      "id": "9.2",
+      "title": "Observability",
+      "requirements": [
+        {
+          "id": "TDD-001-R026",
+          "kind": "non-functional",
+          "text": "Observability: structured JSON logs, and metrics for request latency, 409 rate, outbox backlog and failed sends.",
+          "quote": "Structured JSON logs; metrics for request latency, `409` rate, outbox backlog and failed sends."
+        }
+      ]
+    },
+    {
+      "id": "9.3",
+      "title": "Backups",
+      "requirements": [
+        {
+          "id": "TDD-001-R027",
+          "kind": "non-functional",
+          "text": "Backups: a daily PostgreSQL snapshot with 30-day retention.",
+          "quote": "Daily PostgreSQL snapshot, 30-day retention."
+        }
+      ]
+    },
+    {
+      "id": "9.4",
+      "title": "Performance",
+      "requirements": [
+        {
+          "id": "TDD-001-R028",
+          "kind": "non-functional",
+          "text": "Performance: the floor-day query is indexed on (day, status), responses for 300 desks stay under 50 KB, with a target of p95 under 500 ms on the API and under 2 s to render.",
+          "quote": "Floor-day query indexed on `(day, status)`; responses for 300 desks under 50 KB."
+        }
+      ]
+    },
+    {
+      "id": "9.5",
+      "title": "Concurrency",
+      "requirements": [
+        {
+          "id": "TDD-001-R029",
+          "kind": "non-functional",
+          "text": "Concurrency is handled by the partial unique indexes, with no application-level locks for reservations; outage and closed-day changes lock the affected reservation rows.",
+          "quote": "Partial unique indexes (§5); no application-level locks for reservations."
+        }
+      ]
+    },
+    {
+      "id": "9.6",
+      "title": "Browser support",
+      "requirements": [
+        {
+          "id": "TDD-001-R030",
+          "kind": "non-functional",
+          "text": "Browser support: the last two versions of Chrome, Edge, Safari and Firefox, tested at 360, 768 and 1280 px.",
+          "quote": "Last two versions of Chrome, Edge, Safari, Firefox; tested at 360, 768 and 1280 px."
+        }
+      ]
+    },
+    {
+      "id": "9.7",
+      "title": "Audit",
+      "requirements": [
+        {
+          "id": "TDD-001-R031",
+          "kind": "non-functional",
+          "text": "Audit: every reservation, release, outage, closed-day and layout change writes an audit_event in the same transaction as the change.",
+          "quote": "Every reservation, release, outage, closed-day and layout change writes `audit_event` in the same transaction as the change."
+        }
+      ]
+    },
+    {
+      "id": "10.1",
+      "title": "Unit tests for the time rules",
+      "requirements": [
+        {
+          "id": "TDD-001-R032",
+          "kind": "setup",
+          "text": "Unit tests cover the time rules — bookable days, cut-off, reminder time — across time zones and daylight-saving changes.",
+          "quote": "Unit tests for the time rules (bookable days, cut-off, reminder time) across time zones and daylight-saving changes."
+        }
+      ]
+    },
+    {
+      "id": "10.2",
+      "title": "API integration tests",
+      "requirements": [
+        {
+          "id": "TDD-001-R033",
+          "kind": "setup",
+          "text": "API integration tests run against a real PostgreSQL container, including two concurrent reservations for one desk and for one person on one day.",
+          "quote": "API integration tests against a real PostgreSQL container, including two concurrent reservations for one desk and"
+        }
+      ]
+    },
+    {
+      "id": "10.3",
+      "title": "End-to-end tests",
+      "requirements": [
+        {
+          "id": "TDD-001-R034",
+          "kind": "setup",
+          "text": "End-to-end tests with Playwright cover reserving, releasing before and after 09:00, and an outage cancelling a reservation and producing its email, captured by a test SMTP server.",
+          "quote": "End-to-end tests (Playwright) for reserving, releasing before and after 09:00, and an outage cancelling a"
+        }
+      ]
+    },
+    {
+      "id": "10.4",
+      "title": "Load test",
+      "requirements": [
+        {
+          "id": "TDD-001-R035",
+          "kind": "setup",
+          "text": "A load test covers the floor view with 300 desks and 200 concurrent users.",
+          "quote": "Load test of the floor view with 300 desks and 200 concurrent users."
+        }
+      ]
+    },
+    {
+      "id": "11.1",
+      "title": "Container image and release step",
+      "requirements": [
+        {
+          "id": "TDD-001-R036",
+          "kind": "setup",
+          "text": "One container image; api and worker run from it with different commands, and migrations run as a release step before the new api starts.",
+          "quote": "One container image; `api` and `worker` run from it with different commands."
+        }
+      ]
+    },
+    {
+      "id": "11.2",
+      "title": "Configuration",
+      "requirements": [
+        {
+          "id": "TDD-001-R037",
+          "kind": "setup",
+          "text": "Configuration is by environment variables: DATABASE_URL, OIDC_ISSUER, OIDC_CLIENT_ID, OIDC_CLIENT_SECRET, SESSION_SECRET, RELEASE_TOKEN_SECRET, SMTP_URL, MAIL_FROM and PUBLIC_URL.",
+          "quote": "Configuration by environment variables"
+        }
+      ]
+    },
+    {
+      "id": "11.3",
+      "title": "Environments",
+      "requirements": [
+        {
+          "id": "TDD-001-R038",
+          "kind": "setup",
+          "text": "Environments are development (local Docker Compose with PostgreSQL and a test SMTP server), staging and production.",
+          "quote": "Environments: development (local Docker Compose with PostgreSQL and a test SMTP server), staging, production."
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Open technical questions",
+      "requirements": []
+    }
+  ]
+}

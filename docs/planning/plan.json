@@ -1,0 +1,1018 @@
+{
+  "schema": 1,
+  "plan_version": 1,
+  "based_on_version": null,
+  "mode": "new",
+  "created_at": "2026-12-01T05:37:52Z",
+  "sources": [
+    {
+      "id": "BRD-001",
+      "type": "BRD",
+      "title": "Desk Booking — Business Requirements Document",
+      "version": "1.1",
+      "sha256": "2b8d91c94dc31c0b5184c86b8e21d189718252e465ec08e6a0eb78f2c4b0665a",
+      "path": "docs/sources/BRD-001-desk-booking-business-requirements-document"
+    },
+    {
+      "id": "TDD-001",
+      "type": "TDD",
+      "title": "Desk Booking — Technical Design Document",
+      "version": "1.0",
+      "sha256": "18fa70cd531e379bda3f227d072b38784da40fbb68dd9095e15634022e3c2fae",
+      "path": "docs/sources/TDD-001-desk-booking-technical-design-document"
+    }
+  ],
+  "requirements": [
+    {
+      "source": "BRD-001",
+      "section": "3.1"
+    },
+    {
+      "source": "BRD-001",
+      "section": "3.2"
+    },
+    {
+      "source": "BRD-001",
+      "section": "3.3"
+    },
+    {
+      "source": "BRD-001",
+      "section": "3.4"
+    },
+    {
+      "source": "BRD-001",
+      "section": "3.5"
+    },
+    {
+      "source": "BRD-001",
+      "section": "5.1"
+    },
+    {
+      "source": "BRD-001",
+      "section": "5.2"
+    },
+    {
+      "source": "BRD-001",
+      "section": "5.3"
+    },
+    {
+      "source": "BRD-001",
+      "section": "5.4"
+    },
+    {
+      "source": "BRD-001",
+      "section": "5.5"
+    },
+    {
+      "source": "BRD-001",
+      "section": "5.6"
+    },
+    {
+      "source": "BRD-001",
+      "section": "5.7"
+    },
+    {
+      "source": "BRD-001",
+      "section": "5.8"
+    },
+    {
+      "source": "BRD-001",
+      "section": "5.9"
+    },
+    {
+      "source": "BRD-001",
+      "section": "5.10"
+    },
+    {
+      "source": "BRD-001",
+      "section": "5.11"
+    },
+    {
+      "source": "BRD-001",
+      "section": "6.1"
+    },
+    {
+      "source": "BRD-001",
+      "section": "6.2"
+    },
+    {
+      "source": "BRD-001",
+      "section": "6.3"
+    },
+    {
+      "source": "BRD-001",
+      "section": "8.1"
+    },
+    {
+      "source": "BRD-001",
+      "section": "8.2"
+    },
+    {
+      "source": "TDD-001",
+      "section": "2.1"
+    },
+    {
+      "source": "TDD-001",
+      "section": "2.2"
+    },
+    {
+      "source": "TDD-001",
+      "section": "2.3"
+    },
+    {
+      "source": "TDD-001",
+      "section": "2.4"
+    },
+    {
+      "source": "TDD-001",
+      "section": "2.5"
+    },
+    {
+      "source": "TDD-001",
+      "section": "2.6"
+    },
+    {
+      "source": "TDD-001",
+      "section": "3.1"
+    },
+    {
+      "source": "TDD-001",
+      "section": "3.2"
+    },
+    {
+      "source": "TDD-001",
+      "section": "3.3"
+    },
+    {
+      "source": "TDD-001",
+      "section": "3.4"
+    },
+    {
+      "source": "TDD-001",
+      "section": "3.5"
+    },
+    {
+      "source": "TDD-001",
+      "section": "3.6"
+    },
+    {
+      "source": "TDD-001",
+      "section": "4.1"
+    },
+    {
+      "source": "TDD-001",
+      "section": "4.2"
+    },
+    {
+      "source": "TDD-001",
+      "section": "4.3"
+    },
+    {
+      "source": "TDD-001",
+      "section": "5.1"
+    },
+    {
+      "source": "TDD-001",
+      "section": "5.2"
+    },
+    {
+      "source": "TDD-001",
+      "section": "5.3"
+    },
+    {
+      "source": "TDD-001",
+      "section": "5.4"
+    },
+    {
+      "source": "TDD-001",
+      "section": "6.1"
+    },
+    {
+      "source": "TDD-001",
+      "section": "7.1"
+    },
+    {
+      "source": "TDD-001",
+      "section": "7.2"
+    },
+    {
+      "source": "TDD-001",
+      "section": "7.3"
+    },
+    {
+      "source": "TDD-001",
+      "section": "7.4"
+    },
+    {
+      "source": "TDD-001",
+      "section": "9.1"
+    },
+    {
+      "source": "TDD-001",
+      "section": "9.2"
+    },
+    {
+      "source": "TDD-001",
+      "section": "9.3"
+    },
+    {
+      "source": "TDD-001",
+      "section": "9.4"
+    },
+    {
+      "source": "TDD-001",
+      "section": "9.5"
+    },
+    {
+      "source": "TDD-001",
+      "section": "9.6"
+    },
+    {
+      "source": "TDD-001",
+      "section": "9.7"
+    },
+    {
+      "source": "TDD-001",
+      "section": "10.1"
+    },
+    {
+      "source": "TDD-001",
+      "section": "10.2"
+    },
+    {
+      "source": "TDD-001",
+      "section": "10.3"
+    },
+    {
+      "source": "TDD-001",
+      "section": "10.4"
+    },
+    {
+      "source": "TDD-001",
+      "section": "11.1"
+    },
+    {
+      "source": "TDD-001",
+      "section": "11.2"
+    },
+    {
+      "source": "TDD-001",
+      "section": "11.3"
+    }
+  ],
+  "features": [
+    {
+      "id": "F-001",
+      "title": "Set up the office floors and desks",
+      "summary": "The office admin records the office's floors and each floor's desks with their short labels, equipment and position, and keeps them current. Only an office admin can change them, and no two desks on a floor share a label.",
+      "wave": 3,
+      "priority": "must",
+      "depends_on": [
+        "F-009",
+        "F-010"
+      ],
+      "provides": [
+        "floors and desks with labels unique per floor and soft-deleted, never hard-removed",
+        "desk attributes: monitor, standing desk, window seat",
+        "the admin-only gate the other admin screens reuse"
+      ],
+      "requirements": [
+        {
+          "source": "BRD-001",
+          "section": "3.1"
+        },
+        {
+          "source": "BRD-001",
+          "section": "3.5"
+        },
+        {
+          "source": "BRD-001",
+          "section": "5.1"
+        },
+        {
+          "source": "BRD-001",
+          "section": "5.2"
+        },
+        {
+          "source": "BRD-001",
+          "section": "6.3"
+        },
+        {
+          "source": "BRD-001",
+          "section": "8.1"
+        }
+      ],
+      "frd": "docs/planning/features/F-001-set-up-the-office-floors-and-desks/frd.md",
+      "added_in": 1,
+      "estimate": {
+        "method": "iris-hours-v1",
+        "size": "M",
+        "risk": "Standard",
+        "ui": true,
+        "reuse": false,
+        "signals": [
+          "6 requirements",
+          "2 entities changed (floor, desk)",
+          "1 contract (floor and desk maintenance)",
+          "1 screen",
+          "1 admin-only rule with its own test (+2 security)",
+          "2 dependencies (F-009, F-010)"
+        ],
+        "adjustments": [],
+        "hours": {
+          "o": 8.25,
+          "m": 11,
+          "p": 22,
+          "e": 12.38
+        },
+        "days": 1
+      },
+      "frd_sha256": "32cacdcf671ce047ed93b60296175e03752db0ba98982256757614288d48c4a8"
+    },
+    {
+      "id": "F-002",
+      "title": "Manage closed days, then see the floor and book a desk",
+      "summary": "The office admin maintains the public holidays, and closing a day also releases anyone who held a desk on it. Staff pick a bookable day, see the whole floor with each desk free, taken or unusable, narrow it by equipment and position, and take one desk — one per person per day, and never two people on the same desk.",
+      "wave": 4,
+      "priority": "must",
+      "depends_on": [
+        "F-001",
+        "F-009",
+        "F-010",
+        "F-012"
+      ],
+      "provides": [
+        "the closed-day list and the closed-or-open answer for any date in office time",
+        "reservations: one person, one desk, one day",
+        "the floor-for-a-day view with free, taken, mine and unavailable desks and filters",
+        "the booking window, the one-desk-per-person-per-day rule and the exclusive claim"
+      ],
+      "requirements": [
+        {
+          "source": "BRD-001",
+          "section": "3.2"
+        },
+        {
+          "source": "BRD-001",
+          "section": "3.3"
+        },
+        {
+          "source": "BRD-001",
+          "section": "3.4"
+        },
+        {
+          "source": "BRD-001",
+          "section": "5.4"
+        },
+        {
+          "source": "BRD-001",
+          "section": "5.5"
+        },
+        {
+          "source": "BRD-001",
+          "section": "5.6"
+        },
+        {
+          "source": "BRD-001",
+          "section": "5.10"
+        },
+        {
+          "source": "BRD-001",
+          "section": "6.1"
+        },
+        {
+          "source": "BRD-001",
+          "section": "6.2"
+        },
+        {
+          "source": "TDD-001",
+          "section": "9.4"
+        },
+        {
+          "source": "TDD-001",
+          "section": "9.5"
+        },
+        {
+          "source": "TDD-001",
+          "section": "9.6"
+        }
+      ],
+      "frd": "docs/planning/features/F-002-manage-closed-days-and-public-holidays/frd.md",
+      "added_in": 1,
+      "estimate": {
+        "method": "iris-hours-v1",
+        "size": "L",
+        "risk": "High",
+        "ui": true,
+        "reuse": false,
+        "signals": [
+          "12 requirements",
+          "2 entities changed (reservation, closed day)",
+          "4 contracts (calendar, floor for a day, claim a desk, closed-day maintenance)",
+          "2 screens",
+          "2 FRD-specific NFRs (2-second floor view with its own performance test, browser support)",
+          "4 dependencies (F-001, F-009, F-010, F-012)"
+        ],
+        "adjustments": [],
+        "hours": {
+          "o": 15.75,
+          "m": 21,
+          "p": 63,
+          "e": 27.13
+        },
+        "days": 2
+      },
+      "frd_sha256": "167318d87084fc18b1c36c35f26ad15dba04278b3643754e08f518e1eeb354f7"
+    },
+    {
+      "id": "F-004",
+      "title": "Give up a reservation before the cutoff",
+      "summary": "Staff give up a reservation until 09:00 office time on the day itself, after which it stands. A desk given up is free for others straight away, including from a link in an email.",
+      "wave": 5,
+      "priority": "must",
+      "depends_on": [
+        "F-002"
+      ],
+      "provides": [
+        "the release action and its 09:00 office-time cutoff",
+        "release tokens that free a reservation from an email link without sign-in"
+      ],
+      "requirements": [
+        {
+          "source": "BRD-001",
+          "section": "5.8"
+        }
+      ],
+      "frd": "docs/planning/features/F-004-give-up-a-reservation-before-the-cutoff/frd.md",
+      "added_in": 1,
+      "estimate": {
+        "method": "iris-hours-v1",
+        "size": "S",
+        "risk": "Standard",
+        "ui": true,
+        "reuse": false,
+        "signals": [
+          "1 requirement",
+          "1 entity changed (the reservation gains its release)",
+          "2 contracts (release a reservation, release by token)",
+          "1 screen",
+          "1 dependency (F-002)"
+        ],
+        "adjustments": [],
+        "hours": {
+          "o": 3.56,
+          "m": 4.75,
+          "p": 9.5,
+          "e": 5.34
+        },
+        "days": 1
+      },
+      "frd_sha256": "4baf6a136d400599d15d52b471a8ead4a85b9dfbc363c5f9d0319ec3d2c3a7d1"
+    },
+    {
+      "id": "F-005",
+      "title": "See my own reservations",
+      "summary": "Staff see the desks they have reserved from today on and everything from the last 30 days, and nothing of anyone else's.",
+      "wave": 5,
+      "priority": "must",
+      "depends_on": [
+        "F-002"
+      ],
+      "provides": [
+        "the signed-in user's own reservations, upcoming and for the last 30 days"
+      ],
+      "requirements": [
+        {
+          "source": "BRD-001",
+          "section": "5.7"
+        }
+      ],
+      "frd": "docs/planning/features/F-005-see-my-own-reservations/frd.md",
+      "added_in": 1,
+      "estimate": {
+        "method": "iris-hours-v1",
+        "size": "S",
+        "risk": "Standard",
+        "ui": true,
+        "reuse": false,
+        "signals": [
+          "1 requirement",
+          "1 contract (own reservations)",
+          "1 screen",
+          "1 dependency (F-002)"
+        ],
+        "adjustments": [],
+        "hours": {
+          "o": 3.56,
+          "m": 4.75,
+          "p": 9.5,
+          "e": 5.34
+        },
+        "days": 1
+      },
+      "frd_sha256": "272bf71d8a4e15b33c395879e657c3eb551833eccb06ca999e072fd86c38675b"
+    },
+    {
+      "id": "F-006",
+      "title": "Take a desk out of use and tell anyone affected",
+      "summary": "The office admin marks a desk unusable for a period, for example during repair, seeing first whose reservations it will cancel. Everyone affected is emailed, and the desk stays in the office as unavailable rather than disappearing.",
+      "wave": 5,
+      "priority": "must",
+      "depends_on": [
+        "F-001",
+        "F-002",
+        "F-012"
+      ],
+      "provides": [
+        "unavailable periods per desk, with their reservations cancelled in the same transaction",
+        "the outage notice email to everyone affected",
+        "removal refused while a desk is still held in the future"
+      ],
+      "requirements": [
+        {
+          "source": "BRD-001",
+          "section": "5.3"
+        },
+        {
+          "source": "BRD-001",
+          "section": "8.2"
+        }
+      ],
+      "frd": "docs/planning/features/F-006-take-a-desk-out-of-use-and-tell-anyone-affected/frd.md",
+      "added_in": 1,
+      "estimate": {
+        "method": "iris-hours-v1",
+        "size": "S",
+        "risk": "High",
+        "ui": true,
+        "reuse": false,
+        "signals": [
+          "2 requirements",
+          "1 entity changed (desk outage, plus the affected reservations)",
+          "1 contract (mark a desk unusable)",
+          "1 notification event",
+          "1 screen",
+          "3 dependencies (F-001, F-002, F-012)"
+        ],
+        "adjustments": [],
+        "hours": {
+          "o": 3.56,
+          "m": 4.75,
+          "p": 14.25,
+          "e": 6.14
+        },
+        "days": 1
+      },
+      "frd_sha256": "93c6a8976e2d8d717b76f2b02938dc7382860e5eb6511da66d10a4be41e286c5"
+    },
+    {
+      "id": "F-007",
+      "title": "Remind people the day before and let them give the desk up",
+      "summary": "At 17:00 office time on the day before each reservation that still stands, the person gets an email carrying a link that gives the desk up, working to the same 09:00 cutoff as anywhere else.",
+      "wave": 6,
+      "priority": "must",
+      "depends_on": [
+        "F-002",
+        "F-004",
+        "F-012"
+      ],
+      "provides": [
+        "the 17:00 day-before reminder email and its release link"
+      ],
+      "requirements": [
+        {
+          "source": "BRD-001",
+          "section": "5.9"
+        }
+      ],
+      "frd": "docs/planning/features/F-007-remind-people-the-day-before-and-let-them-give-the-desk-up/frd.md",
+      "added_in": 1,
+      "estimate": {
+        "method": "iris-hours-v1",
+        "size": "S",
+        "risk": "Standard",
+        "ui": false,
+        "reuse": false,
+        "signals": [
+          "1 requirement",
+          "1 entity changed (the queued reminder)",
+          "1 contract (queue a reminder when a reservation is made)",
+          "1 reminder event",
+          "3 dependencies (F-002, F-004, F-012)"
+        ],
+        "adjustments": [],
+        "hours": {
+          "o": 3.19,
+          "m": 4.25,
+          "p": 8.5,
+          "e": 4.78
+        },
+        "days": 1
+      },
+      "frd_sha256": "8955292c131bdc2a4ae9bb255566e1e7d92edfccf1fcdca34f3494e51a566509"
+    },
+    {
+      "id": "F-008",
+      "title": "Record who did what and when",
+      "summary": "Every reservation, release, outage, closed-day and layout change is recorded with who made it and when, in the same transaction as the change, so the facilities manager can report on usage from that record. This plan builds the record only.",
+      "wave": 6,
+      "priority": "must",
+      "depends_on": [
+        "F-001",
+        "F-002",
+        "F-004",
+        "F-006"
+      ],
+      "provides": [
+        "an audit event for every reservation, release, outage, closed-day and layout change, with who, when and the before and after values"
+      ],
+      "requirements": [
+        {
+          "source": "BRD-001",
+          "section": "5.11"
+        },
+        {
+          "source": "TDD-001",
+          "section": "9.7"
+        }
+      ],
+      "frd": "docs/planning/features/F-008-record-who-did-what-and-when/frd.md",
+      "added_in": 1,
+      "estimate": {
+        "method": "iris-hours-v1",
+        "size": "S",
+        "risk": "Standard",
+        "ui": false,
+        "reuse": false,
+        "signals": [
+          "2 requirements",
+          "1 entity changed (audit event)",
+          "1 contract (write an audit event)",
+          "4 dependencies (F-001, F-002, F-004, F-006)"
+        ],
+        "adjustments": [],
+        "hours": {
+          "o": 3.19,
+          "m": 4.25,
+          "p": 8.5,
+          "e": 4.78
+        },
+        "days": 1
+      },
+      "frd_sha256": "b4caf79d71449a00474c0730e949b3bc523ee3334c38b512d4b23d47be5ef2f5"
+    },
+    {
+      "id": "F-009",
+      "title": "Project scaffold, API service and database",
+      "summary": "The repository builds and runs: a React and TypeScript web app, a Fastify API service in TypeScript, and a PostgreSQL 16 database created by a forward-only migration baseline holding the whole data model. Office time is stored and computed on the server.",
+      "wave": 1,
+      "priority": "must",
+      "depends_on": [],
+      "provides": [
+        "the React 19 and Vite web app, responsive from 360 px",
+        "the Node.js 22 Fastify API service with Drizzle ORM",
+        "PostgreSQL 16 with the full data model and the partial unique indexes",
+        "the Drizzle Kit migration baseline, forward-only",
+        "office.time_zone and server-side office-time computation, with timestamps in UTC",
+        "the /api/v1 JSON conventions"
+      ],
+      "kind": "setup",
+      "requirements": [
+        {
+          "source": "TDD-001",
+          "section": "2.1"
+        },
+        {
+          "source": "TDD-001",
+          "section": "2.2"
+        },
+        {
+          "source": "TDD-001",
+          "section": "2.3"
+        },
+        {
+          "source": "TDD-001",
+          "section": "4.1"
+        },
+        {
+          "source": "TDD-001",
+          "section": "4.2"
+        },
+        {
+          "source": "TDD-001",
+          "section": "4.3"
+        },
+        {
+          "source": "TDD-001",
+          "section": "5.1"
+        },
+        {
+          "source": "TDD-001",
+          "section": "5.2"
+        },
+        {
+          "source": "TDD-001",
+          "section": "5.3"
+        },
+        {
+          "source": "TDD-001",
+          "section": "5.4"
+        },
+        {
+          "source": "TDD-001",
+          "section": "6.1"
+        }
+      ],
+      "frd": "docs/planning/features/F-009-project-scaffold-api-service-and-database/frd.md",
+      "added_in": 1,
+      "estimate": {
+        "method": "iris-hours-v1",
+        "size": "L",
+        "risk": "Standard",
+        "ui": false,
+        "reuse": false,
+        "signals": [
+          "11 requirements",
+          "9 tables in the data model",
+          "1 schema migration tree",
+          "1 contract (the /api/v1 conventions)"
+        ],
+        "adjustments": [],
+        "hours": {
+          "o": 14.63,
+          "m": 19.5,
+          "p": 39,
+          "e": 21.94
+        },
+        "days": 1
+      },
+      "frd_sha256": "368cd709dba90c45bad43f6958cb1c70eff056c3de7548d15f3c45c88e2c7994"
+    },
+    {
+      "id": "F-010",
+      "title": "Sign-in, session and the security baseline",
+      "summary": "A person signs in through the company's single sign-on, is recognised by name, email and office-admin group, and every later request is authorised against that session. Nothing in the product asks for a password.",
+      "wave": 2,
+      "priority": "must",
+      "depends_on": [
+        "F-009"
+      ],
+      "provides": [
+        "the OIDC sign-in and the 8-hour session cookie",
+        "the person record upserted from the token claims",
+        "the admin role from the office-admin group, and 403 for employees on admin endpoints",
+        "the CSRF check on state-changing requests"
+      ],
+      "kind": "setup",
+      "requirements": [
+        {
+          "source": "TDD-001",
+          "section": "3.1"
+        },
+        {
+          "source": "TDD-001",
+          "section": "3.2"
+        },
+        {
+          "source": "TDD-001",
+          "section": "3.3"
+        },
+        {
+          "source": "TDD-001",
+          "section": "3.4"
+        },
+        {
+          "source": "TDD-001",
+          "section": "3.5"
+        },
+        {
+          "source": "TDD-001",
+          "section": "3.6"
+        },
+        {
+          "source": "TDD-001",
+          "section": "9.1"
+        }
+      ],
+      "frd": "docs/planning/features/F-010-sign-in-session-and-the-security-baseline/frd.md",
+      "added_in": 1,
+      "estimate": {
+        "method": "iris-hours-v1",
+        "size": "M",
+        "risk": "High",
+        "ui": false,
+        "reuse": false,
+        "signals": [
+          "7 requirements",
+          "1 entity changed (person)",
+          "1 contract (sign-in and session)",
+          "1 security NFR with its own test (+2 security)",
+          "1 dependency (F-009)"
+        ],
+        "adjustments": [],
+        "hours": {
+          "o": 7.5,
+          "m": 10,
+          "p": 30,
+          "e": 12.92
+        },
+        "days": 1
+      },
+      "frd_sha256": "1ac84fe314c453fb174cf5573ea024ad105ecfc642e040f67c4540d3f4ba6fcc"
+    },
+    {
+      "id": "F-011",
+      "title": "Environments, deployment and operations",
+      "summary": "The product can be deployed and watched: one container image running the API and the worker, migrations as a release step, configuration by environment variables, development, staging and production environments.",
+      "wave": 2,
+      "priority": "must",
+      "depends_on": [
+        "F-009"
+      ],
+      "provides": [
+        "the single container image running api and worker",
+        "migrations as a release step",
+        "configuration by environment variables",
+        "development, staging and production environments",
+        "structured logs, metrics and daily backups"
+      ],
+      "kind": "setup",
+      "requirements": [
+        {
+          "source": "TDD-001",
+          "section": "2.4"
+        },
+        {
+          "source": "TDD-001",
+          "section": "2.5"
+        },
+        {
+          "source": "TDD-001",
+          "section": "9.2"
+        },
+        {
+          "source": "TDD-001",
+          "section": "9.3"
+        },
+        {
+          "source": "TDD-001",
+          "section": "11.1"
+        },
+        {
+          "source": "TDD-001",
+          "section": "11.2"
+        },
+        {
+          "source": "TDD-001",
+          "section": "11.3"
+        }
+      ],
+      "frd": "docs/planning/features/F-011-environments-deployment-and-operations/frd.md",
+      "added_in": 1,
+      "estimate": {
+        "method": "iris-hours-v1",
+        "size": "S",
+        "risk": "Standard",
+        "ui": false,
+        "reuse": false,
+        "signals": [
+          "7 requirements",
+          "2 FRD-specific NFRs (observability, backups)",
+          "1 dependency (F-009)"
+        ],
+        "adjustments": [],
+        "hours": {
+          "o": 3.19,
+          "m": 4.25,
+          "p": 8.5,
+          "e": 4.78
+        },
+        "days": 1
+      },
+      "frd_sha256": "90798c4a75fc03f4a23eda1065fb860d3f918db9fd227ba4bcee9e56a3f127c2"
+    },
+    {
+      "id": "F-012",
+      "title": "Outbox email dispatch and the mail worker",
+      "summary": "Emails leave the product without anyone waiting for them: queued rows in the outbox are dispatched by the worker every 30 seconds, retried with backoff, and never lose an outage notice.",
+      "wave": 2,
+      "priority": "must",
+      "depends_on": [
+        "F-009"
+      ],
+      "provides": [
+        "the worker process and its outbox dispatch loop",
+        "send retries with backoff and a give-up rule",
+        "the reminder check that suppresses a reminder whose reservation no longer stands",
+        "a single email sender other features queue through"
+      ],
+      "kind": "setup",
+      "requirements": [
+        {
+          "source": "TDD-001",
+          "section": "2.6"
+        },
+        {
+          "source": "TDD-001",
+          "section": "7.1"
+        },
+        {
+          "source": "TDD-001",
+          "section": "7.2"
+        },
+        {
+          "source": "TDD-001",
+          "section": "7.3"
+        },
+        {
+          "source": "TDD-001",
+          "section": "7.4"
+        }
+      ],
+      "frd": "docs/planning/features/F-012-outbox-email-dispatch-and-the-mail-worker/frd.md",
+      "added_in": 1,
+      "estimate": {
+        "method": "iris-hours-v1",
+        "size": "S",
+        "risk": "High",
+        "ui": false,
+        "reuse": false,
+        "signals": [
+          "5 requirements",
+          "1 entity changed (outbox)",
+          "1 event (outbox dispatch)",
+          "1 SMTP integration with a test SMTP server",
+          "1 dependency (F-009)"
+        ],
+        "adjustments": [],
+        "hours": {
+          "o": 3.19,
+          "m": 4.25,
+          "p": 12.75,
+          "e": 5.49
+        },
+        "days": 1
+      },
+      "frd_sha256": "0420e559f6c8152a2211795d9227e0641ecc6de374e999ed935c3d3c59eaa273"
+    },
+    {
+      "id": "F-013",
+      "title": "Test harness and automated checks",
+      "summary": "The project's own tests run and prove the hard parts: the time rules across time zones, two concurrent claims on one desk and on one person, the end-to-end flows including an outage email, and the floor view under load.",
+      "wave": 3,
+      "priority": "must",
+      "depends_on": [
+        "F-009",
+        "F-010"
+      ],
+      "provides": [
+        "unit tests for the time rules across time zones and daylight saving",
+        "API integration tests against a real PostgreSQL container, including concurrency",
+        "Playwright end-to-end tests with a test SMTP server",
+        "a load test of the floor view at 300 desks and 200 users"
+      ],
+      "kind": "setup",
+      "requirements": [
+        {
+          "source": "TDD-001",
+          "section": "10.1"
+        },
+        {
+          "source": "TDD-001",
+          "section": "10.2"
+        },
+        {
+          "source": "TDD-001",
+          "section": "10.3"
+        },
+        {
+          "source": "TDD-001",
+          "section": "10.4"
+        }
+      ],
+      "frd": "docs/planning/features/F-013-test-harness-and-automated-checks/frd.md",
+      "added_in": 1,
+      "estimate": {
+        "method": "iris-hours-v1",
+        "size": "S",
+        "risk": "Standard",
+        "ui": false,
+        "reuse": false,
+        "signals": [
+          "4 requirements",
+          "2 dependencies (F-009, F-010)"
+        ],
+        "adjustments": [],
+        "hours": {
+          "o": 3.19,
+          "m": 4.25,
+          "p": 8.5,
+          "e": 4.78
+        },
+        "days": 1
+      },
+      "frd_sha256": "080fa0b92fc674484d9a3cd7fcf554d42f3255380796f25f64927ed887c68752"
+    }
+  ],
+  "existing": []
+}
